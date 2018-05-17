@@ -1,6 +1,6 @@
 # Manual Cortadora Láser Auzolab
 ***
-
+![cortadora general](https://github.com/j0s3b4/manual_laser_auzolab/blob/master/photo6048814159530929848.jpg)
 1. Introducción
 1. Antes de encender la máquina
 1. Cómo se enciende
